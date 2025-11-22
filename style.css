@@ -89,6 +89,7 @@ header{
   letter-spacing: 8px;
   background: linear-gradient(90deg, #fff8dc, #fbe6a1, #ffd700);
   background-size: 200% auto;
+  background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   display: block;
